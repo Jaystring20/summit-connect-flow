@@ -25,7 +25,7 @@ dist-ssr
 .env.*
 !.env.example
 
-# Claude Code session files
+# Local tool settings
 .claude/
 
 # Editor directories and files
@@ -38,3 +38,5 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+.lovable/
+.vercel/

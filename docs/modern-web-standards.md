@@ -118,9 +118,9 @@ if (state.status === "success") {
 
 ## React Patterns (2025)
 
-### Server Components vs Client Components (Not applicable to Lovable, but know the difference)
+### Server Components vs Client Components (background)
 
-Lovable uses Vite (client-side only), but understanding this helps for future migrations:
+Useful background for future migrations:
 
 ```tsx
 // Server Component (default in Next.js 13+)
@@ -129,7 +129,7 @@ async function SpeakerList() {
   return <>{/* Render */}</>;
 }
 
-// Client Component (all Lovable components are this)
+// Client Component (most components are this)
 "use client"; // Would use this in Next.js
 
 import { useState } from "react";
@@ -590,7 +590,7 @@ onLCP(console.log);
 
 ## Dependency Management
 
-### Essential Dependencies (Lovable Default)
+### Essential Dependencies (Default)
 
 ```json
 {
