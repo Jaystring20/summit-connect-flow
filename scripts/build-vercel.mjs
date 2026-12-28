@@ -2,9 +2,8 @@
 /**
  * Custom Vercel build script using Build Output API v3.
  *
- * @lovable.dev/vite-tanstack-config overrides the Nitro server preset,
- * so `preset: "vercel"` in vite.config.ts is ignored and output always
- * lands in dist/ instead of .vercel/output/. This script bridges that gap.
+ * The build writes to dist/ rather than .vercel/output/, so this script
+ * assembles the layout Vercel expects.
  */
 
 import { execSync } from 'child_process';
